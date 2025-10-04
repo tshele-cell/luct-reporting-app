@@ -1,7 +1,6 @@
 const mysql = require('mysql2');
 require('dotenv').config();
 
-// Create database connection pool
 const pool = mysql.createPool({
     host: process.env.DB_HOST,
     user: process.env.DB_USER,
@@ -12,7 +11,7 @@ const pool = mysql.createPool({
     queueLimit: 0
 });
 
-// Test database connection
+
 pool.getConnection((err, connection) => {
     if (err) {
         console.error('Database connection failed:', err);
