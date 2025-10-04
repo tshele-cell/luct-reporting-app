@@ -1,0 +1,70 @@
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+
+.navbar-brand {
+  font-weight: bold;
+  color: #2c3e50 !important;
+}
+
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  border: none;
+  border-radius: 15px;
+}
+
+
+.dashboard-card {
+  transition: transform 0.2s;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+
+.activity-list .activity-item {
+  border-left: 3px solid #007bff;
+  padding-left: 10px;
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  
+  .navbar-nav {
+    text-align: center;
+  }
+}
+
+
+.btn-warning {
+  color: white;
+}
+
+.btn-outline-warning:hover {
+  color: white;
+}
